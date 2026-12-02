@@ -1,7 +1,7 @@
 const config = {
   fecha: '2027-01-23T16:00:00-06:00',
   lugar: '11 Av. 15-34, Colonia San Ignacio, Zona 7 de Mixco, Guatemala',
-  hora: '4:00 p. m.',
+  hora: '5:00 p. m.',
   mapa: 'https://maps.app.goo.gl/PGA5Cg3UJtVKTiecA',
   musica: 'https://nicollefelipe.github.io/XV-Linsy/assets/all-of-me.mp3',
   api: 'https://script.google.com/macros/s/AKfycbzbIUOjTRCRaNh9pQuspmJpryWyZtcUTVbgdbWvxOw1TVBJIWEkeQfwnbiJhS-AL5SS/exec' // URL /exec de Google Apps Script
