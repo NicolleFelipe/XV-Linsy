@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>XV años | Linsy Yesminda García Gonon</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         PORTADA DE LA INVITACIÓN
+    ====================================== -->
+
+    <section id="cover" class="cover card-shell">
+
+        <div class="frame"></div>
+
+        <!-- Decoraciones florales -->
+
+        <img class="floral top-left"
+             src="assets/floral-top.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="floral top-right"
+             src="assets/floral-right.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="floral bottom-right"
+             src="assets/floral-bottom.png"
+             alt=""
+             aria-hidden="true">
+
+        <!-- Mariposas animadas -->
+
+        <img class="butterfly butterfly-a"
+             src="assets/butterfly.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="butterfly butterfly-b"
+             src="assets/butterfly.png"
+             alt=""
+             aria-hidden="true">
+
+        <div class="cover-content">
+
+            <div class="crown crown-small">♛</div>
+
+            <p class="eyebrow">
+                MIS QUINCE AÑOS
+            </p>
+
+            <h1 class="title name-title">
+                <span>Linsy Yesminda</span>
+            </h1>
+
+            <p class="subtitle">
+                Presiona el sobre para descubrir la invitación
+            </p>
+
+            <!-- Sobre animado -->
+
+            <button id="envelope"
+                    class="envelope"
+                    type="button"
+                    aria-label="Abrir invitación">
+
+                <!-- Tarjeta interior -->
+
+                <span class="letter-card" aria-hidden="true">
+
+                    <img class="letter-floral"
+                         src="assets/floral-top.png"
+                         alt="">
+
+                    <span class="letter-heading">
+                        MIS XV AÑOS
+                    </span>
+
+                    <span class="letter-monogram">
+                        Linsy Yesminda
+                    </span>
+
+                    <span class="letter-date">
+                        23 de enero de 2027
+                    </span>
+
+                    <span class="letter-decoration">
+                        ❦
+                    </span>
+
+                </span>
+
+                <span class="envelope-back"
+                      aria-hidden="true"></span>
+
+                <span class="envelope-flap"
+                      aria-hidden="true"></span>
+
+                <span class="envelope-front"
+                      aria-hidden="true"></span>
+
+                <img class="seal"
+                     src="assets/seal.png"
+                     alt=""
+                     aria-hidden="true">
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONTENIDO DE LA INVITACIÓN
+    ====================================== -->
+
+    <main id="invitation"
+          class="card-shell"
+          hidden>
+
+        <div class="frame"></div>
+
+        <!-- Decoraciones -->
+
+        <img class="floral top-left inside"
+             src="assets/floral-top.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="floral top-right inside"
+             src="assets/floral-right.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="floral bottom-right inside"
+             src="assets/floral-bottom.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="butterfly butterfly-c"
+             src="assets/butterfly.png"
+             alt=""
+             aria-hidden="true">
+
+        <img class="butterfly butterfly-d"
+             src="assets/butterfly.png"
+             alt=""
+             aria-hidden="true">
+
+
+        <!-- =====================================
+             PRESENTACIÓN
+        ====================================== -->
+
+        <section class="hero compact">
+
+            <div class="crown small">♛</div>
+
+            <p class="eyebrow">
+                MIS QUINCE AÑOS
+            </p>
+
+            <h1 class="title inner-title">
+
+                <span>Linsy Yesminda</span>
+
+                <span>García Gonon</span>
+
+            </h1>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+            <p class="hero-copy">
+
+                Hay momentos en la vida que se guardan
+                para siempre en el corazón, y hoy quiero
+                compartir contigo uno de los más especiales
+                de mi historia.
+
+            </p>
+
+            <p class="hero-copy small-copy">
+
+                Con la bendición de Dios y el amor
+                de mi familia, tengo el honor de invitarte
+                a celebrar mis quince años.
+
+            </p>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+            <p class="hero-copy">
+                Con el amor y la bendición de mis padres
+            </p>
+
+            <p class="parents">
+
+                Antonieta Gonon
+
+                <br>
+
+                Gilberto García
+
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             FECHA Y HORA DEL EVENTO
+        ====================================== -->
+
+        <section class="event-information">
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+            <h2 class="section-title">
+                Acompáñame a celebrar
+            </h2>
+
+            <p class="event-message">
+
+                Una noche llena de magia, alegría
+                y momentos inolvidables.
+
+            </p>
+
+            <div class="event-date">
+
+                <p class="event-month">
+                    ENERO
+                </p>
+
+                <div class="date-row">
+
+                    <span>SÁBADO</span>
+
+                    <strong>23</strong>
+
+                    <span>2027</span>
+
+                </div>
+
+                <p id="hour" class="event-hour">
+                    4:00 p. m.
+                </p>
+
+            </div>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+
+            <!-- =====================================
+                 RECEPCIÓN
+            ====================================== -->
+
+            <div class="event-location">
+
+                <svg class="event-icon"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.3"
+                     aria-hidden="true">
+
+                    <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+
+                    <circle cx="12" cy="10" r="3"/>
+
+                </svg>
+
+                <h2 class="section-title">
+                    Recepción
+                </h2>
+
+                <h3 class="venue-title">
+                    Las Cascadas
+                </h3>
+
+                <p id="venue">
+
+                    11 Av. 15-34, Colonia San Ignacio,
+                    Zona 7 de Mixco, Guatemala.
+
+                </p>
+
+                <a id="map"
+                   class="button"
+                   href="https://maps.app.goo.gl/PGA5Cg3UJtVKTiecA"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Cómo llegar
+
+                </a>
+
+            </div>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CALENDARIO
+        ====================================== -->
+
+        <section class="compact calendar-wrap">
+
+            <h2 class="section-title">
+                Reserva la fecha
+            </h2>
+
+            <p class="eyebrow">
+                ENERO 2027
+            </p>
+
+            <div id="calendar"
+                 class="calendar">
+            </div>
+
+            <p class="section-copy calendar-message">
+
+                Un día muy especial que deseo
+                compartir contigo.
+
+            </p>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CUENTA REGRESIVA
+        ====================================== -->
+
+        <section class="compact countdown-wrap">
+
+            <h2 class="section-title">
+                Cada vez falta menos
+            </h2>
+
+            <p class="section-copy">
+
+                La cuenta regresiva para vivir
+                una noche inolvidable ha comenzado.
+
+            </p>
+
+            <div id="countdown"
+                 class="countdown">
+            </div>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MENSAJE ESPECIAL
+        ====================================== -->
+
+        <section class="compact special-message">
+
+            <img class="message-butterfly"
+                 src="assets/butterfly.png"
+                 alt=""
+                 aria-hidden="true">
+
+            <h2 class="section-title">
+                Un sueño hecho realidad
+            </h2>
+
+            <p class="hero-copy">
+
+                Hoy comienza una nueva etapa de mi vida,
+                llena de sueños, ilusiones y nuevas aventuras.
+
+                Me hará muy feliz contar con tu presencia
+                en este momento tan importante para mí.
+
+            </p>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONFIRMACIÓN DE ASISTENCIA
+        ====================================== -->
+
+        <section class="compact rsvp-wrap">
+
+            <p class="eyebrow">
+                CONFIRMACIÓN
+            </p>
+
+            <h2 class="section-title">
+                Confirma tu asistencia
+            </h2>
+
+            <p class="section-copy">
+
+                Tu presencia será el mejor regalo
+                en este día tan especial.
+
+                Por favor, confirma tu asistencia.
+
+            </p>
+
+            <form id="response"
+                  class="form-grid">
+
+                <label>
+
+                    Nombre del invitado o familia
+
+                    <input id="name"
+                           type="text"
+                           maxlength="150"
+                           required
+                           placeholder="Escribe tu nombre">
+
+                </label>
+
+                <label>
+
+                    ¿Podrás acompañarnos?
+
+                    <select id="attendance" required>
+
+                        <option value="">
+                            Selecciona una opción
+                        </option>
+
+                        <option value="si">
+                            Sí, con mucho gusto
+                        </option>
+
+                        <option value="no">
+                            No podré asistir
+                        </option>
+
+                    </select>
+
+                </label>
+
+                <div id="details-form"
+                     class="details-form"
+                     hidden>
+
+                    <label>
+
+                        Cantidad de personas, incluyéndote
+
+                        <input id="number"
+                               type="number"
+                               min="1"
+                               step="1"
+                               value="1">
+
+                    </label>
+
+                    <label>
+
+                        Nombres de acompañantes (opcional)
+
+                        <textarea id="companions"
+                                  maxlength="1000"
+                                  placeholder="Escribe los nombres de tus acompañantes"></textarea>
+
+                    </label>
+
+                </div>
+
+                <label>
+
+                    Mensaje para Linsy (opcional)
+
+                    <textarea id="message"
+                              maxlength="1000"
+                              placeholder="Déjanos un mensaje especial..."></textarea>
+
+                </label>
+
+                <button class="button"
+                        type="submit">
+
+                    Confirmar asistencia
+
+                </button>
+
+            </form>
+
+            <p id="pending"
+               class="pending"
+               role="status">
+            </p>
+
+            <div class="ornate-divider">
+                <span>❦</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             DESPEDIDA
+        ====================================== -->
+
+        <footer class="footer-note">
+
+            <p class="farewell-message">
+
+                Hay momentos que se vuelven inolvidables
+                cuando los compartimos con las personas
+                que queremos.
+
+                Gracias por ser parte de mi historia.
+
+            </p>
+
+            <h2 class="section-title">
+                ¡Te espero!
+            </h2>
+
+            <p>Con cariño,</p>
+
+            <span>
+                Linsy Yesminda
+            </span>
+
+            <img class="footer-butterfly"
+                 src="assets/butterfly.png"
+                 alt=""
+                 aria-hidden="true">
+
+        </footer>
+
+
+        <!-- =====================================
+             REPRODUCTOR DE MÚSICA
+        ====================================== -->
+
+        <button id="music"
+                class="music-floating"
+                type="button"
+                hidden>
+
+            ♫ Reproducir música
+
+        </button>
+
+        <audio id="audio" loop></audio>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
