@@ -1,5 +1,5 @@
 const config = {
-  fecha: '2027-01-23T16:00:00-06:00',
+  fecha: '2027-01-23T17:00:00-06:00',
   lugar: '11 Av. 15-34, Colonia San Ignacio, Zona 7 de Mixco, Guatemala',
   hora: '5:00 p. m.',
   mapa: 'https://maps.app.goo.gl/PGA5Cg3UJtVKTiecA',
